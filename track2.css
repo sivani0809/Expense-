@@ -1,0 +1,78 @@
+body{
+   font-family: "Comfortaa", sans-serif;
+   text-transform: capitalize;
+}
+.header{
+    background:blue;
+    color: aliceblue;
+    padding-left: 25px;
+    font-size: x-large;
+    
+}
+.input-form{
+ 
+display: flex;
+border: 1px solid black;
+justify-content: space-around;
+width: 95%;
+margin: auto;
+border-radius: 8px;
+box-shadow: 0px 2px 4px blue;
+margin-top: 15px;
+padding: 10px 0px;
+}
+
+
+#add-button{
+    background-color: blue;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: x-large;
+    font-weight: 600px;
+    color: aliceblue;
+}
+.inputs{
+    width: 30%;
+
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    margin: auto;
+}
+.card{
+    background: blue;
+    border: 0px;
+    height: 150px;
+
+}
+.card-body{
+    color: aliceblue;
+}
+.transaction-table{
+    border: 1px solid black;
+    width: 95%;
+    margin: auto;
+    border-radius: 8px;
+    overflow: hidden;
+font-weight: 900;
+box-shadow: 0px 4px 4px  rgba(0,0,0,0.50);
+padding: 0px;
+}
+#header-row{
+    background: blue;
+}
+#header-row th{
+    padding: 15px 10px;
+    color: aliceblue;
+}
+.delete-button,
+.delete-button:hover
+{
+    background: red;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}

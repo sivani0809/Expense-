@@ -1,0 +1,69 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+   font-family: "Comfortaa", sans-serif;
+   text-transform: capitalize;
+}
+
+
+.parent{
+
+    position: relative;
+    border:1px solid black ;
+       height: 100vh;
+  overflow: hidden;
+ 
+display: flex;
+align-items: center;
+
+
+}
+
+.solid-circle{
+    height: 750px;
+    width:750px ;
+    background-color: blue;
+    border-radius: 50%;
+    position: absolute;
+    right: -370px;
+    top:-120px;
+    z-index: 1;
+}
+.header-home{
+
+display: flex;
+    justify-content: space-between;
+   
+  z-index: 2;
+    width: 100%;
+    top: 10px;
+    padding: 0px 25px;
+    position: absolute;
+
+}
+#click-here-button{
+  
+background-color: white;
+color: blue;
+font-size: large;
+font-weight: 600;
+box-shadow: 0px 4px 4px rgba(0,0,0,0.50);
+}
+.name{
+color: blue;
+font-size: 100px;
+}
+.form-floating{
+  box-shadow: 4px 4px 6px rgba(0,0,0,0.50);
+  border-radius: 8px;
+}
+#login-button{
+  background-color: blue;
+  color: aliceblue;
+  padding: 0px 15px;
+}
+.main-content{
+  margin-left: 25px;
+}
